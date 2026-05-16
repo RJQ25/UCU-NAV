@@ -1,0 +1,45 @@
+name: ucu_nav
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.5.0
+  cloud_firestore: ^6.3.0
+  firebase_auth: ^6.2.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.2.0
+  firebase_storage: ^13.1.0
+  image_cropper: 7.1.0
+  http: ^1.6.0
+
+dependency_overrides:
+  image_cropper_platform_interface: 7.1.0
+  web: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/MyLogo.png
+    - assets/images/map_1.png
+    - assets/images/logoNoTXT.png
+
+fonts:
+  - family: Poppins
+    fonts:
+      - asset: assets/fonts/Poppins-Regular.ttf
+      - asset: assets/fonts/Poppins-Bold.ttf
+        weight: 700

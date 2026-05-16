@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576238699260",
+    "project_id": "ucu-nav",
+    "storage_bucket": "ucu-nav.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576238699260:android:24a0a5965bf736197a4d79",
+        "android_client_info": {
+          "package_name": "com.example.ucu_nav"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABWV5aZwhcRH2MqvJwig27mF15vHfYny4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
